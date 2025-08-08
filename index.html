@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Student Portfolio</title>
+  <!-- Bootstrap CSS CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC"
+      crossorigin="anonymous">
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+  <div class="container-fluid"> 
+    <a class="navbar-brand" href="#">
+      <img src="image/Logo3.0.png" alt="My Portfolio Logo" class="logo-img">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navmenu" aria-controls="navmenu" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navmenu">
+      <ul class="navbar-nav ms-auto gap-2">
+        <li class="nav-item"><a class="nav-link" href="#portfolio">Portfolio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        <li class="nav-item"><a class="btn btn-outline-primary" href="#contact">Get in Touch</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+  <!-- Header / Hero -->
+  <header class="py-5 text-center">
+    <div class="container">
+      <h1 class="display-5 fw-bold">MyPortfolio</h1>
+      <p class="lead mb-4">Featuring my projects and ways to reach out.</p>
+      <a href="#portfolio" class="btn btn-accent btn-lg">View Projects</a>
+    </div>
+  </header>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="portfolio-section container" style="background-color: #000000;">
+    <div class="text-center mb-5">  
+      <h2 class="fw-bold">My Projects</h2>
+      
+    </div>
+    <div class="row g-4">
+      <!-- Project 1 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card project-card">
+          <img src="image/samplework..png" class="card-img-top" alt="Tetris Game">
+          <div class="card-body">
+            <h5 class="card-title">
+              <a class="project-title" data-project="1">Project 1</a>
+            </h5>
+            <p class="card-text">A C++ Tetris game with piece spawning, rotation, collision detection, line clearing, scoring, next-piece preview, and increasing speed for added challenge.</p>
+            <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalProject1">More Details</button>
+          </div>
+        </div>
+      </div>
+      <!-- Project 2 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card project-card">
+          <img src="image/samplework2.png" class="card-img-top" alt="A Quiz Bee Program">
+          <div class="card-body">
+            <h5 class="card-title">
+              <a class="project-title" data-project="2">Project2</a>
+            </h5>
+            <p class="card-text">A C++ Quiz Bee game for 2–5 teams with interactive questions, real-time score tracking, and competitive rounds that test knowledge and quick thinking.</p>
+            <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalProject2">More Details</button>
+          </div>
+        </div>
+      </div>
+      <!-- Project 3 -->
+      <div class="col-md-6 col-lg-4">
+        <div class="card project-card">
+          <img src="image/logo2..png" class="card-img-top" alt="UI Design">
+          <div class="card-body">
+            <h5 class="card-title">
+              <a class="project-title" data-project="3">Project3</a>
+            </h5>
+            <p class="card-text">One of my original design projects created using Canva, showcasing my creativity and attention to visual detail.</p>
+            <button class="btn btn-outline-primary" data-bs-toggle="modal" data-bs-target="#modalProject3">More Details</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modals -->
+  <!-- Modal 1 -->
+  <div class="modal fade" id="modalProject1" tabindex="-1" aria-labelledby="modalProject1Label" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalProject1Label">Project One Details</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>Name:</strong> Tetris Game</p>
+          <p><strong>Tech Stack:</strong> C++</p>
+          <p><strong>Description:</strong> A faithful remake of the classic Tetris arcade game with smooth piece movement and challenging level progression.</p>
+          <p><strong>Features:</strong></p>
+          <ul>
+            <li>Piece spawning, rotation, and collision detection</li>
+            <li>Line clearing and scoring system</li>
+            <li>Increasing fall speed for added difficulty</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>         
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Modal 2 -->
+  <div class="modal fade" id="modalProject2" tabindex="-1" aria-labelledby="modalProject2Label" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalProject2Label">Project Two Details</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>Name:</strong> Quiz Bee Game</p>
+          <p><strong>Tech Stack:</strong> C++</p>
+          <p><strong>Description:</strong> An interactive quiz competition supporting 2–5 teams, designed for fun and fast-paced gameplay.</p>
+          <p><strong>Features:</strong></p>
+          <ul>
+            <li>Multi-team support (2–5 teams)</li>
+            <li>Score tracking per team</li>
+            <li>Randomized question selection</li>
+            <li>Clear and easy-to-use interface</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Modal 3 -->
+  <div class="modal fade" id="modalProject3" tabindex="-1" aria-labelledby="modalProject3Label" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="modalProject3Label">Project Three Details</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+        </div>
+        <div class="modal-body">
+          <p><strong>Name:</strong> Canva UI Design Project</p>
+          <p><strong>Tech Stack:</strong> Canva</p>
+          <p><strong>Description:</strong> A visually engaging user interface design showcasing creativity, balance, and effective use of space.</p>
+          <p><strong>Features:</strong></p>
+          <ul>
+            <li>Clean, modern layout</li>
+            <li>Consistent color scheme and typography</li>
+            <li>Designed for user-friendly navigation</li>
+          </ul>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>    
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Form -->
+<section id="contact" class="container">
+  <div class="form-section">
+    <div class="row">
+      <div class="col-lg-6 mb-4">
+        <h3>Contact Me</h3>
+
+        <!-- Social Icons -->
+        <div class="social-icon mb-3">
+          <a href="https://www.facebook.com/andreilance/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+          <a href="https://x.com/Lance_Trivino?t=-rxbYPPp3XGWUiEz4OdVOA&s=09" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+          <a href="https://www.instagram.com/lance_trvs?igsh=MWNlZGUzYnV1NjR3bg==" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+          <a href="https://discord.com/user/744739273605120020" target="_blank"><i class="fa-brands fa-discord"></i></a>
+          <a href="https://www.tiktok.com/@smoshiiii?_t=8jQjo01Ts49&_r=1" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+          <a href="https://github.com/Smoshiii-30" target="_blank"><i class="fa-brands fa-github"></i></a>    
+        </div>
+
+      </div>
+      <div class="col-lg-6">
+        <form id="contactForm" novalidate>
+          <div class="mb-3">
+            <label for="name" class="form-label">Name<span class="text-danger">*</span></label>
+            <input type="text" class="form-control" id="name" required placeholder="Your name">
+            <div class="invalid-feedback">Please enter your name.</div>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Email<span class="text-danger">*</span></label>
+            <input type="email" class="form-control" id="email" required placeholder="you@example.com">
+            <div class="invalid-feedback">Please enter a valid email.</div>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message<span class="text-danger">*</span></label>
+            <textarea class="form-control" id="message" rows="4" required placeholder="Your message"></textarea>
+            <div class="invalid-feedback">Please enter a message.</div>
+          </div>
+          <button type="submit" class="btn btn-accent w-100">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer class="container">
+    <p>&copy; <span id="year"></span> akin lng to</p>
+  </footer>
+
+  <!-- Bootstrap JS (with Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+     crossorigin="anonymous"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>   
